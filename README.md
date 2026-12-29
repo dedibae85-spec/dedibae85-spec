@@ -1,4 +1,4 @@
-# Hi, I'm Dedi Aco
+# Hi, I'm Dedi
 
 Lecturer at **Universitas Palopo**, founder and director of **Universal London English School (ULES)** in Palopo, Indonesia, and a PhD student in Education and Human Potentials Development at **National Dong Hwa University**, Taiwan.
 
